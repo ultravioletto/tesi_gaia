@@ -28,16 +28,26 @@
     'h' → HELP: mostra lista comandi
 */
 
+
+
+/*
+Board: "ESP32S3 Dev Module"
+USB CDC On Boot: Enabled
+Upload Mode: "USB-OTG (TinyUSB)" oppure "USB-CDC"
+Flash Size: 16MB
+PSRAM: OPI PSRAM
+
+*/
 #include <WiFi.h>
 #include <WiFiUdp.h>
 #include <OSCMessage.h>
 
 // ── Configurazione WiFi ─────────────────────────────────────
-const char* WIFI_SSID     = "IL_TUO_SSID";      // ← modifica
-const char* WIFI_PASSWORD = "LA_TUA_PASSWORD";   // ← modifica
+const char* WIFI_SSID     = "Vodafone-casanostra";      // ← modifica
+const char* WIFI_PASSWORD = "brunoygaia";   // ← modifica
 
 // ── Configurazione OSC ──────────────────────────────────────
-const char* TD_IP   = "192.168.1.100";  // ← IP del PC con TouchDesigner
+const char* TD_IP   = "192.168.1.9";  // ← IP del PC con TouchDesigner
 const int   TD_PORT = 9000;             // ← porta OSC In in TouchDesigner
 
 // ── Configurazione seriale da Arduino ───────────────────────
